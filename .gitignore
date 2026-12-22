@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Estado local e firmware proprietário (recriado automaticamente pelo core.py)
+data/
+*.db
+*.db-journal
+*.mvr
+olt_ssh_host_ed25519*
+
+# Credenciais, variáveis locais e documentos privados
+*credenciais*.txt
+*.env
+!*.env.example
+docs_brain/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
